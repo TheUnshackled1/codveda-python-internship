@@ -41,7 +41,7 @@ class NumberGuessingApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
         self.title("Codveda — Number Guessing Game")
-        self.geometry("420x470")
+        self.geometry("440x510")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.secret = generate_secret()
@@ -134,6 +134,7 @@ class NumberGuessingApp(tk.Tk):
         ).pack(fill="x")
         input_row = tk.Frame(self, bg=COLORS["bg"])
         input_row.pack(fill="x", padx=20, pady=(0, 14))
+        input_row.columnconfigure(0, weight=1)
         self.entry = tk.Entry(
             input_row,
             textvariable=self.guess_var,
@@ -149,7 +150,7 @@ class NumberGuessingApp(tk.Tk):
             font=("Segoe UI", 16, "bold"),
             justify="center",
         )
-        self.entry.pack(side="left", fill="both", expand=True, ipady=8, padx=(0, 10))
+        self.entry.grid(row=0, column=0, sticky="nsew", ipady=8, padx=(0, 10))
         self.guess_btn = self._make_button(
             input_row,
             "Guess",
@@ -158,7 +159,7 @@ class NumberGuessingApp(tk.Tk):
             COLORS["primary_hover"],
             font_size=13,
         )
-        self.guess_btn.pack(side="right")
+        self.guess_btn.grid(row=0, column=1, sticky="nsew")
         footer = tk.Frame(self, bg=COLORS["bg"])
         footer.pack(fill="x", padx=20, pady=(4, 20))
         footer.columnconfigure(0, weight=1)
