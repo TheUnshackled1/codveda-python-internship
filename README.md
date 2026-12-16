@@ -43,20 +43,51 @@ codveda-python-internship/
 
 ---
 
-## Tasks Overview
+## Project Showcase & Output Previews
 
 ### Level 1 (Basic)
-- **Task 1: Simple Calculator** — Performs addition, subtraction, multiplication, and division with functions and `ZeroDivisionError` handling.
-- **Task 2: Number Guessing Game** *(Optional)* — Generates a random number between 1 and 100 and gives the user feedback (`Too high` / `Too low`) within a limited number of attempts.
-- **Task 3: Word Counter** — Reads a text file, splits its content into words, counts them, and handles `FileNotFoundError`.
+This folder contains the Level 1 Python Development Internship tasks.
 
-### Level 2 (Intermediate)
+#### Task 1: Simple Calculator (GUI)
+Launches the Tkinter desktop calculator (supports both mouse clicks and keyboard input):
+```bash
+python Level_1_Basic/task1_simple_calculator.py
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. Addition (`add()`) | 02. Subtraction (`subtract()`) | 03. Multiplication (`multiply()`) | 04. Division (`divide()`) |
+| :---: | :---: | :---: | :---: |
+| ![Addition](Level_1_Basic/screenshots/01_add.png) | ![Subtraction](Level_1_Basic/screenshots/02_subtract.png) | ![Multiplication](Level_1_Basic/screenshots/03_multiply.png) | ![Division](Level_1_Basic/screenshots/04_divide.png) |
+
+#### Task 2: Number Guessing Game (GUI)
+Launches the Tkinter Number Guessing Game (`1–100`, up to `10` attempts, with live hints and guess history):
+```bash
+python Level_1_Basic/task2_number_guessing.py
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. Too Low Feedback | 02. Too High Feedback | 03. Correct Guess (Win) | 04. Max Attempts (Game Over) |
+| :---: | :---: | :---: | :---: |
+| ![Too Low](Level_1_Basic/screenshots/05_guess_too_low.png) | ![Too High](Level_1_Basic/screenshots/06_guess_too_high.png) | ![Correct Guess](Level_1_Basic/screenshots/07_guess_correct.png) | ![Game Over](Level_1_Basic/screenshots/08_guess_game_over.png) |
+
+#### Task 3: Word Counter *(Upcoming)*
+- Reads a text file, splits its content into words, counts them, and handles `FileNotFoundError`.
+
+---
+
+### Level 2 (Intermediate) *(Upcoming)*
 - **Task 2: Data Scraper** — Uses `requests` and `BeautifulSoup` to extract data from a web page and export it to CSV.
 - **Task 3: API Integration** — Sends `GET` requests to an external API, parses the JSON response, formats the output, and handles request/response errors.
+- *Output previews and run instructions will be added here upon completion.*
 
-### Level 3 (Advanced)
+---
+
+### Level 3 (Advanced) *(Upcoming)*
 - **Task 1: Django Web Application with Authentication** — A Django web app featuring user registration, login/logout, role-based permissions, and email password reset.
 - **Task 2: Basic File Encryption/Decryption** — Encrypts and decrypts text files and saves the output to a new file.
+- *Output previews and setup instructions will be added here upon completion.*
 
 ---
 
