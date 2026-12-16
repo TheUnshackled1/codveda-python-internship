@@ -13,11 +13,12 @@ codveda-python-internship/
 ├── .gitignore                         # Ignore __pycache__/, .env, venv/, and db.sqlite3
 │
 ├── Level_1_Basic/
-│   ├── README.md                      # Instructions to run Level 1 tasks
+│   ├── README.md                      # Instructions & output previews for Level 1 tasks
 │   ├── task1_simple_calculator.py     # Functions for +, -, *, /, user input, ZeroDivisionError handling
 │   ├── task2_number_guessing.py       # Optional: Number Guessing Game (1-100)
 │   ├── task3_word_counter.py          # File reader, word splitter/counter, FileNotFoundError handling
-│   └── sample.txt                     # Sample text file to test Task 3 immediately
+│   ├── sample.txt                     # Sample text file to test Task 3 immediately
+│   └── screenshots/                   # GUI output preview screenshots for Task 1
 │
 ├── Level_2_Intermediate/
 │   ├── README.md                      # Setup & library requirements for Level 2
