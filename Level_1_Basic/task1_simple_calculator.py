@@ -63,7 +63,7 @@ def format_number(value: float) -> str:
 class CalculatorApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
-        self.title("Codveda — Simple Calculator")
+        self.title("Codveda")
         self.geometry("360x540")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
@@ -80,7 +80,7 @@ class CalculatorApp(tk.Tk):
     def _build_ui(self) -> None:
         header = tk.Label(
             self,
-            text="CODVEDA • PYTHON INTERNSHIP",
+            text="CODVEDA Simple Calculator",
             bg=COLORS["bg"],
             fg=COLORS["muted"],
             font=("Segoe UI", 9, "bold"),
