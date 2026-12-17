@@ -72,8 +72,17 @@ python Level_1_Basic/task2_number_guessing.py
 | :---: | :---: | :---: | :---: |
 | ![Too Low](Level_1_Basic/screenshots/05_guess_too_low.png) | ![Too High](Level_1_Basic/screenshots/06_guess_too_high.png) | ![Correct Guess](Level_1_Basic/screenshots/07_guess_correct.png) | ![Game Over](Level_1_Basic/screenshots/08_guess_game_over.png) |
 
-#### Task 3: Word Counter *(Upcoming)*
-- Reads a text file, splits its content into words, counts them, and handles `FileNotFoundError`.
+#### Task 3: Word Counter (GUI)
+Launches the Tkinter Word Counter (`sample.txt` ready out-of-the-box, file browser, live preview, and `FileNotFoundError` handling):
+```bash
+python Level_1_Basic/task3_word_counter.py
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. Initial Ready State | 02. `sample.txt` Analyzed | 03. Custom File Analyzed | 04. `FileNotFoundError` Handling |
+| :---: | :---: | :---: | :---: |
+| ![Initial State](Level_1_Basic/screenshots/09_word_counter_initial.png) | ![Sample File](Level_1_Basic/screenshots/10_word_counter_sample.png) | ![Custom File](Level_1_Basic/screenshots/11_word_counter_custom.png) | ![FileNotFoundError](Level_1_Basic/screenshots/12_word_counter_not_found.png) |
 
 ---
 
