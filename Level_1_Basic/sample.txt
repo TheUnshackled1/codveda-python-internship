@@ -1,0 +1,5 @@
+Welcome to the Codveda Technology Python Development Internship!
+This sample text file is designed to test the Level 1 Word Counter application.
+
+Python makes file handling, text processing, and error management simple and readable.
+By reading files safely and handling exceptions like FileNotFoundError, your programs stay reliable even when unexpected inputs occur.
