@@ -126,8 +126,8 @@ python Level_1_Basic/task3_word_counter.py
 
 ## Demo & Submission Links
 
-- **LinkedIn Profile:** `<Add your LinkedIn profile link>`
-- **Level 1 Demo Video:** `<Add LinkedIn video link>`
+- **LinkedIn Profile:** https://www.linkedin.com/in/john-tyrone-coronel/
+- **Level 1 Demo Video:** https://www.linkedin.com/feed/update/urn:li:activity:7539570338230136833/
 - **Level 2 Demo Video:** `<Add LinkedIn video link>`
 - **Level 3 Demo Video:** `<Add LinkedIn video link>`
 
