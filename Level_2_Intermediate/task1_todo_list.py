@@ -69,7 +69,7 @@ class TodoApp(tk.Tk):
         self.data_file = data_file
         self.tasks = load_tasks(self.data_file)
         self.title("Codveda — To-Do List")
-        self.geometry("540x560")
+        self.geometry("540x600")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.task_var = tk.StringVar()
@@ -116,22 +116,22 @@ class TodoApp(tk.Tk):
             font=("Segoe UI", 9, "bold"),
             anchor="w",
         ).pack(fill="x", padx=20, pady=(16, 2))
-        header_row = tk.Frame(self, bg=COLORS["bg"])
-        header_row.pack(fill="x", padx=20, pady=(0, 12))
         tk.Label(
-            header_row,
+            self,
             text="To-Do List Manager",
             bg=COLORS["bg"],
             fg=COLORS["text"],
             font=("Segoe UI", 20, "bold"),
-        ).pack(side="left")
+            anchor="w",
+        ).pack(fill="x", padx=20)
         tk.Label(
-            header_row,
+            self,
             textvariable=self.summary_var,
             bg=COLORS["bg"],
             fg=COLORS["muted"],
             font=("Segoe UI", 10, "bold"),
-        ).pack(side="right", pady=(6, 0))
+            anchor="w",
+        ).pack(fill="x", padx=20, pady=(2, 12))
         input_row = tk.Frame(self, bg=COLORS["bg"])
         input_row.pack(fill="x", padx=20, pady=(0, 12))
         input_row.columnconfigure(0, weight=1)
