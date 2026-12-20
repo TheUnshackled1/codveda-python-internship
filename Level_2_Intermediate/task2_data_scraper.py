@@ -103,7 +103,7 @@ class ScraperApp(tk.Tk):
         super().__init__()
         self.output_file = output_file
         self.title("Codveda — Web Data Scraper")
-        self.geometry("700x580")
+        self.geometry("700x650")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.url_var = tk.StringVar(value=DEFAULT_URL)
@@ -223,6 +223,7 @@ class ScraperApp(tk.Tk):
             columns=[col[0] for col in COLUMNS],
             show="headings",
             style="Codveda.Treeview",
+            height=9,
         )
         for col_id, heading, width, anchor in COLUMNS:
             self.tree.heading(col_id, text=heading)
