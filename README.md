@@ -125,8 +125,21 @@ python Level_2_Intermediate/task2_data_scraper.py --cli
 | :---: | :---: | :---: | :---: |
 | ![Ready State](Level_2_Intermediate/screenshots/05_scraper_ready.png) | ![Scraped Books](Level_2_Intermediate/screenshots/06_scraper_results.png) | ![Page 2](Level_2_Intermediate/screenshots/07_scraper_page2.png) | ![HTTP Error](Level_2_Intermediate/screenshots/08_scraper_error.png) |
 
-#### Task 3: API Integration *(Upcoming)*
-- Sends `GET` requests to an external API, parses the JSON response, formats the output, and handles request/response errors.
+#### Task 3: API Integration (GUI & CLI)
+Fetches live weather data for any city from the Open-Meteo REST API using `requests.get`, parses JSON responses, and handles request/lookup errors:
+```bash
+python Level_2_Intermediate/task3_api_integration.py
+```
+Or run in command-line mode:
+```bash
+python Level_2_Intermediate/task3_api_integration.py --cli --city Manila
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. Ready State | 02. Live Weather (`Manila`) | 03. Live Weather (`Tokyo`) | 04. City Not Found Handling |
+| :---: | :---: | :---: | :---: |
+| ![Ready State](Level_2_Intermediate/screenshots/09_api_ready.png) | ![Manila Weather](Level_2_Intermediate/screenshots/10_api_manila.png) | ![Tokyo Weather](Level_2_Intermediate/screenshots/11_api_tokyo.png) | ![API Error](Level_2_Intermediate/screenshots/12_api_error.png) |
 
 ---
 

@@ -46,3 +46,22 @@ python Level_2_Intermediate/task2_data_scraper.py --cli
 | 01. Ready State | 02. Scraped Books & CSV Saved | 03. Custom Page (`page-2.html`) | 04. HTTP 404 Error Handling |
 | :---: | :---: | :---: | :---: |
 | ![Ready State](screenshots/05_scraper_ready.png) | ![Scraped Books](screenshots/06_scraper_results.png) | ![Page 2](screenshots/07_scraper_page2.png) | ![HTTP Error](screenshots/08_scraper_error.png) |
+
+---
+
+### Task 3: API Integration (GUI & CLI)
+Fetches live weather data for any city using the Open-Meteo REST API (`requests.get`) and displays formatted temperature, feels-like, humidity, wind speed, and conditions:
+```bash
+python Level_2_Intermediate/task3_api_integration.py
+```
+
+Or run the command-line mode directly:
+```bash
+python Level_2_Intermediate/task3_api_integration.py --cli --city Manila
+```
+
+#### 🖥️ Desktop Application Output Preview
+
+| 01. Ready State | 02. Live Weather (`Manila`) | 03. Live Weather (`Tokyo`) | 04. City Not Found Handling |
+| :---: | :---: | :---: | :---: |
+| ![Ready State](screenshots/09_api_ready.png) | ![Manila Weather](screenshots/10_api_manila.png) | ![Tokyo Weather](screenshots/11_api_tokyo.png) | ![API Error](screenshots/12_api_error.png) |

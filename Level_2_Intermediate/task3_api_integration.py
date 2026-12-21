@@ -104,7 +104,7 @@ class WeatherApiApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
         self.title("Codveda — Weather API Client")
-        self.geometry("540x625")
+        self.geometry("540x655")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.city_var = tk.StringVar(value=DEFAULT_CITY)
