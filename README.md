@@ -18,7 +18,7 @@ codveda-python-internship/
 │   ├── task2_number_guessing.py       # Optional: Number Guessing Game (1-100)
 │   ├── task3_word_counter.py          # File reader, word splitter/counter, FileNotFoundError handling
 │   ├── sample.txt                     # Sample text file to test Task 3 immediately
-│   └── screenshots/                   # GUI output preview screenshots for Task 1
+│   └── screenshots/                   # GUI output preview screenshots for Level 1
 │
 ├── Level_2_Intermediate/
 │   ├── README.md                      # Setup, library requirements & output previews for Level 2
@@ -154,7 +154,7 @@ python Level_2_Intermediate/task3_api_integration.py --cli --city Manila
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/TheUnshackled1/codveda-python-internship.git
    cd codveda-python-internship
    ```
 
