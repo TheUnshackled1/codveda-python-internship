@@ -38,7 +38,7 @@ python Level_2_Intermediate/task2_data_scraper.py
 
 Or run the command-line mode directly:
 ```bash
-python Level_2_Intermediate/task2_data_scraper.py --cli
+python Level_2_Intermediate/task2_data_scraper.py
 ```
 
 #### 🖥️ Desktop Application Output Preview
