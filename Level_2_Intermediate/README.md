@@ -19,7 +19,7 @@ python Level_2_Intermediate/task1_todo_list.py
 
 Or run the command-line mode directly:
 ```bash
-python Level_2_Intermediate/task1_todo_list.py --cli
+python Level_2_Intermediate/task1_todo_list.py
 ```
 
 #### 🖥️ Desktop Application Output Preview
