@@ -57,7 +57,7 @@ python Level_2_Intermediate/task3_api_integration.py
 
 Or run the command-line mode directly:
 ```bash
-python Level_2_Intermediate/task3_api_integration.py
+python Level_2_Intermediate/task3_api_integration.py  Manila
 ```
 
 #### 🖥️ Desktop Application Output Preview
