@@ -31,17 +31,21 @@ codveda-python-internship/
 │   └── screenshots/                   # GUI output preview screenshots for Level 2
 │
 └── Level_3_Advanced/
-    ├── README.md                      # Setup instructions (migrations, superuser, email backend)
-    ├── requirements.txt               # Django, cryptography
-    ├── task1_django_auth_app/         # Full Django project folder
+    ├── README.md                      # Setup instructions & output previews for Level 3
+    ├── requirements.txt               # Django>=6.0, python-dotenv
+    ├── task1_django_auth_app/         # Role-Based Task Manager (Django 6.0)
     │   ├── manage.py
+    │   ├── .env.example               # Template for SECRET_KEY & email backend
     │   ├── config/                    # Project settings, URLs, WSGI/ASGI
-    │   ├── accounts/                  # Registration, login/logout, password reset, user roles/permissions
-    │   └── templates/                 # HTML templates for auth & role-based views
-    └── task2_file_encryption/
-        ├── encryptor.py               # Encrypt/decrypt script (Fernet or Caesar cipher)
-        ├── sample_plain.txt           # Sample input file for testing
-        └── sample_encrypted.enc       # Sample encrypted output file
+    │   ├── accounts/                  # Registration, login/logout, password reset, roles & RBAC
+    │   ├── tasks/                     # Task CRUD & Admin Dashboard
+    │   └── templates/                 # Bootstrap 5.3 HTML templates
+    ├── task2_file_encryption/
+    │   ├── encryptor.py               # Encrypt/decrypt script (Fernet or Caesar cipher)
+    │   ├── sample_plain.txt           # Sample input file for testing
+    │   └── sample_encrypted.enc       # Sample encrypted output file
+    ├── task3_n_queens.py              # Backtracking N-Queens solver
+    └── screenshots/                   # Output preview screenshots for Level 3
 ```
 
 ---
@@ -143,10 +147,30 @@ python Level_2_Intermediate/task3_api_integration.py --cli --city Manila
 
 ---
 
-### Level 3 (Advanced) *(Upcoming)*
-- **Task 1: Django Web Application with Authentication** — A Django web app featuring user registration, login/logout, role-based permissions, and email password reset.
-- **Task 2: Basic File Encryption/Decryption** — Encrypts and decrypts text files and saves the output to a new file.
-- *Output previews and setup instructions will be added here upon completion.*
+### Level 3 (Advanced)
+This folder contains the Level 3 Python Development Internship tasks.
+
+#### Task 1: Django Role-Based Task Manager (Auth & RBAC)
+A Django 6.0 web application featuring user registration, login/logout, `@login_required` protection, role-based access control (`Regular User` vs. `Admin`), console email password reset, and Bootstrap 5.3 Task CRUD:
+```bash
+pip install -r Level_3_Advanced/requirements.txt
+cd Level_3_Advanced/task1_django_auth_app
+python manage.py migrate
+python manage.py createsuperuser
+python manage.py runserver
+```
+
+##### 🖥️ Web Application Output Preview
+
+| 01. Login & Auth Portal | 02. Regular User Task List | 03. Create / Edit Task Form | 04. Admin Dashboard & RBAC |
+| :---: | :---: | :---: | :---: |
+| ![Login Screen](Level_3_Advanced/screenshots/01_login.png) | ![User Tasks](Level_3_Advanced/screenshots/02_user_tasks.png) | ![Create Task](Level_3_Advanced/screenshots/03_task_form.png) | ![Admin Dashboard](Level_3_Advanced/screenshots/04_admin_dashboard.png) |
+
+#### Task 2: Basic File Encryption/Decryption *(Upcoming)*
+- Encrypts and decrypts text files and saves the output to a new file.
+
+#### Task 3: N-Queens Problem *(Upcoming)*
+- Solves the classic N-Queens problem using backtracking.
 
 ---
 
