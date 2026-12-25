@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Sign Up • Codveda Task Manager{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-5">
+    <div class="card shadow-sm p-4">
+      <h2 class="h4 fw-bold mb-1">Create an Account</h2>
+      <p class="text-secondary small mb-4">Register as a regular user to manage your tasks.</p>
+      <form method="post" novalidate>
+        {% csrf_token %}
+        {% include "includes/form_fields.html" %}
+        <button type="submit" class="btn btn-primary w-100 fw-semibold">Sign Up</button>
+      </form>
+      <hr class="border-secondary my-4">
+      <p class="text-center text-secondary small mb-0">
+        Already have an account? <a href="{% url 'accounts:login' %}" class="text-primary">Login</a>
+      </p>
+    </div>
+  </div>
+</div>
+{% endblock %}

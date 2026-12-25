@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Tasks • Codveda Task Manager{% endblock %}
+{% block content %}
+<div class="card shadow-sm p-4">
+  <h2 class="h4 fw-bold mb-2">Task Manager Workspace</h2>
+  <p class="text-secondary mb-0">
+    Authenticated as <strong>{{ user.username }}</strong>
+    (Role: <strong>{% if is_admin %}Admin{% else %}Regular User{% endif %}</strong>).
+    Task CRUD & Role-Based Permissions are coming next in Step 4!
+  </p>
+</div>
+{% endblock %}

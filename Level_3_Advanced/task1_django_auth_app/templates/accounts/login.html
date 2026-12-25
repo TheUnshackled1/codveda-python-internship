@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Login • Codveda Task Manager{% endblock %}
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-5">
+    <div class="card shadow-sm p-4">
+      <h2 class="h4 fw-bold mb-1">Welcome Back</h2>
+      <p class="text-secondary small mb-4">Sign in to access your tasks.</p>
+      <form method="post" novalidate>
+        {% csrf_token %}
+        {% include "includes/form_fields.html" %}
+        <button type="submit" class="btn btn-primary w-100 fw-semibold">Login</button>
+      </form>
+      <div class="d-flex justify-content-between mt-3 small">
+        <a href="{% url 'accounts:password_reset' %}" class="text-secondary">Forgot password?</a>
+        <a href="{% url 'accounts:register' %}" class="text-primary">Create account</a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
