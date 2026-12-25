@@ -1,0 +1,67 @@
+{% if tasks %}
+  <div class="table-responsive">
+    <table class="table table-hover align-middle mb-0">
+      <thead>
+        <tr class="text-secondary small text-uppercase">
+          <th>Task</th>
+          {% if show_owner %}<th>Owner</th>{% endif %}
+          <th>Priority</th>
+          <th>Status</th>
+          <th>Due Date</th>
+          <th class="text-end">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for task in tasks %}
+          <tr>
+            <td>
+              <div class="fw-semibold {% if task.status == 'completed' %}text-decoration-line-through text-secondary{% endif %}">
+                {{ task.title }}
+              </div>
+              {% if task.description %}
+                <div class="small text-secondary">{{ task.description|truncatechars:80 }}</div>
+              {% endif %}
+            </td>
+            {% if show_owner %}
+              <td><span class="badge bg-secondary">{{ task.owner.username }}</span></td>
+            {% endif %}
+            <td>
+              {% if task.priority == 'high' %}
+                <span class="badge bg-danger">High</span>
+              {% elif task.priority == 'medium' %}
+                <span class="badge bg-warning text-dark">Medium</span>
+              {% else %}
+                <span class="badge bg-secondary">Low</span>
+              {% endif %}
+            </td>
+            <td>
+              {% if task.status == 'completed' %}
+                <span class="badge bg-success">Completed</span>
+              {% else %}
+                <span class="badge bg-primary">Pending</span>
+              {% endif %}
+            </td>
+            <td class="small text-secondary">{{ task.due_date|default:"—" }}</td>
+            <td class="text-end">
+              <div class="d-inline-flex gap-1">
+                <form method="post" action="{% url 'tasks:task_toggle' task.pk %}" class="m-0">
+                  {% csrf_token %}
+                  <input type="hidden" name="next" value="{{ request.path }}">
+                  <button type="submit" class="btn btn-sm {% if task.status == 'completed' %}btn-outline-warning{% else %}btn-outline-success{% endif %}">
+                    {% if task.status == 'completed' %}Reopen{% else %}Done{% endif %}
+                  </button>
+                </form>
+                <a href="{% url 'tasks:task_update' task.pk %}" class="btn btn-sm btn-outline-light">Edit</a>
+                <a href="{% url 'tasks:task_delete' task.pk %}" class="btn btn-sm btn-outline-danger">Delete</a>
+              </div>
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <div class="text-center py-4 text-secondary">
+    No tasks found. Click <strong>+ New Task</strong> to create one.
+  </div>
+{% endif %}

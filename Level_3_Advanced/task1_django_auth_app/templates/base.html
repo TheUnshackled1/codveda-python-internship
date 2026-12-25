@@ -9,6 +9,7 @@
     body { background-color: #13141f; color: #f8fafc; min-height: 100vh; }
     .card { background-color: #1e1e2e; border: 1px solid #2e3047; }
     .navbar { background-color: #181825 !important; border-bottom: 1px solid #2e3047; }
+    .table { --bs-table-bg: transparent; }
   </style>
 </head>
 <body>
@@ -17,10 +18,16 @@
       <a class="navbar-brand fw-bold text-primary" href="{% url 'tasks:task_list' %}">
         Codveda • Task Manager
       </a>
-      <div class="d-flex align-items-center gap-3">
+      <div class="d-flex align-items-center gap-3 flex-wrap">
         {% if user.is_authenticated %}
+          <a href="{% url 'tasks:task_list' %}" class="nav-link text-light small">Tasks</a>
+          {% if user.is_superuser or user.is_staff or user.profile.role == 'admin' %}
+            <a href="{% url 'tasks:admin_dashboard' %}" class="nav-link text-warning small fw-semibold">
+              Admin Dashboard
+            </a>
+          {% endif %}
           <span class="text-secondary small">
-            Signed in as <strong class="text-light">{{ user.username }}</strong>
+            <strong class="text-light">{{ user.username }}</strong>
             {% if user.is_superuser or user.is_staff or user.profile.role == 'admin' %}
               <span class="badge bg-warning text-dark ms-1">Admin</span>
             {% else %}
