@@ -79,7 +79,7 @@ class EncryptorApp(tk.Tk):
         super().__init__()
         self.key_path = key_path
         self.title("Codveda — File Encryption & Decryption")
-        self.geometry("600x590")
+        self.geometry("600x660")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.path_var = tk.StringVar(value=default_path_label())
@@ -212,7 +212,7 @@ class EncryptorApp(tk.Tk):
             font=("Consolas", 10),
             wrap="word",
             state="disabled",
-            height=9,
+            height=8,
         )
         self.preview_text.pack(fill="both", expand=True)
         footer = tk.Frame(self, bg=COLORS["bg"])
