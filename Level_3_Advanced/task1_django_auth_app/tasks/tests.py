@@ -2,6 +2,8 @@ from django.contrib.auth import get_user_model
 from django.test import TestCase
 from django.urls import reverse
 
+from accounts.models import Profile
+
 from .models import Task
 
 User = get_user_model()
@@ -100,3 +102,12 @@ class TaskCrudAndRbacTests(TestCase):
         delete_resp = self.client.post(reverse("tasks:task_delete", args=[self.alice_task.pk]))
         self.assertRedirects(delete_resp, reverse("tasks:task_list"))
         self.assertFalse(Task.objects.filter(pk=self.alice_task.pk).exists())
+
+    def test_profile_role_admin_grants_dashboard_access_without_superuser(self) -> None:
+        role_admin = User.objects.create_user(username="manager", password="Password123!")
+        role_admin.profile.role = Profile.Role.ADMIN
+        role_admin.profile.save()
+        self.client.force_login(role_admin)
+        dash_resp = self.client.get(reverse("tasks:admin_dashboard"))
+        self.assertEqual(dash_resp.status_code, 200)
+        self.assertContains(dash_resp, "Alice Private Task")
