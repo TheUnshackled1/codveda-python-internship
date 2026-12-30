@@ -32,7 +32,7 @@ codveda-python-internship/
 │
 └── Level_3_Advanced/
     ├── README.md                      # Setup instructions & output previews for Level 3
-    ├── requirements.txt               # Django>=6.0, python-dotenv
+    ├── requirements.txt               # Django>=6.0, python-dotenv, cryptography
     ├── task1_django_auth_app/         # Role-Based Task Manager (Django 6.0)
     │   ├── manage.py
     │   ├── .env.example               # Template for SECRET_KEY & email backend
@@ -41,9 +41,11 @@ codveda-python-internship/
     │   ├── tasks/                     # Task CRUD & Admin Dashboard
     │   └── templates/                 # Bootstrap 5.3 HTML templates
     ├── task2_file_encryption/
-    │   ├── encryptor.py               # Encrypt/decrypt script (Fernet or Caesar cipher)
+    │   ├── encryptor.py               # Fernet file encrypt/decrypt (GUI & 4-option --cli)
     │   ├── sample_plain.txt           # Sample input file for testing
-    │   └── sample_encrypted.enc       # Sample encrypted output file
+    │   ├── sample_encrypted.enc       # Sample encrypted ciphertext output
+    │   ├── sample_decrypted.txt       # Restored plaintext matching original
+    │   └── secret.key                 # Generated locally (ignored by .gitignore)
     ├── task3_n_queens.py              # Backtracking N-Queens solver
     └── screenshots/                   # Output preview screenshots for Level 3
 ```
@@ -166,8 +168,21 @@ python manage.py runserver
 | :---: | :---: | :---: | :---: |
 | ![Login Screen](Level_3_Advanced/screenshots/01_login.png) | ![User Tasks](Level_3_Advanced/screenshots/02_user_tasks.png) | ![Create Task](Level_3_Advanced/screenshots/03_task_form.png) | ![Admin Dashboard](Level_3_Advanced/screenshots/04_admin_dashboard.png) |
 
-#### Task 2: Basic File Encryption/Decryption *(Upcoming)*
-- Encrypts and decrypts text files and saves the output to a new file.
+#### Task 2: Basic File Encryption/Decryption (GUI & CLI)
+Encrypts and decrypts text files using symmetric **Fernet** encryption (`cryptography`), saving new `.enc` and `_decrypted.txt` files without overwriting originals (`*.key` is gitignored for security):
+```bash
+python Level_3_Advanced/task2_file_encryption/encryptor.py
+```
+Or run in 4-option CLI menu mode:
+```bash
+python Level_3_Advanced/task2_file_encryption/encryptor.py --cli
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. Key Ready & Sample Loaded | 02. Encrypted Output (`.enc`) | 03. Decrypted Restored Text | 04. `InvalidToken` Error Handling |
+| :---: | :---: | :---: | :---: |
+| ![Key Ready](Level_3_Advanced/screenshots/05_encryptor_key_ready.png) | ![Encrypted File](Level_3_Advanced/screenshots/06_encryptor_encrypted.png) | ![Decrypted File](Level_3_Advanced/screenshots/07_encryptor_decrypted.png) | ![InvalidToken Error](Level_3_Advanced/screenshots/08_encryptor_error.png) |
 
 #### Task 3: N-Queens Problem *(Upcoming)*
 - Solves the classic N-Queens problem using backtracking.

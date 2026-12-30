@@ -43,3 +43,24 @@ python manage.py test
 | 01. Login & Auth Portal | 02. Regular User Task List | 03. Create / Edit Task Form | 04. Admin Dashboard & RBAC |
 | :---: | :---: | :---: | :---: |
 | ![Login Screen](screenshots/01_login.png) | ![User Tasks](screenshots/02_user_tasks.png) | ![Create Task](screenshots/03_task_form.png) | ![Admin Dashboard](screenshots/04_admin_dashboard.png) |
+
+---
+
+## Task 2: Basic File Encryption/Decryption (GUI & CLI)
+
+Encrypts and decrypts files using symmetric **Fernet** encryption (`cryptography` library). Real `.key` files (`secret.key`) are excluded by `.gitignore`—click **Generate Key** (or Option 1 in CLI) before encrypting or decrypting.
+
+```bash
+python Level_3_Advanced/task2_file_encryption/encryptor.py
+```
+
+Or run the 4-option interactive CLI menu:
+```bash
+python Level_3_Advanced/task2_file_encryption/encryptor.py --cli
+```
+
+#### 🖥️ Desktop Application Output Preview
+
+| 01. Key Ready & Sample Loaded | 02. Encrypted Output (`.enc`) | 03. Decrypted Restored Text | 04. `InvalidToken` Error Handling |
+| :---: | :---: | :---: | :---: |
+| ![Key Ready](screenshots/05_encryptor_key_ready.png) | ![Encrypted File](screenshots/06_encryptor_encrypted.png) | ![Decrypted File](screenshots/07_encryptor_decrypted.png) | ![InvalidToken Error](screenshots/08_encryptor_error.png) |
