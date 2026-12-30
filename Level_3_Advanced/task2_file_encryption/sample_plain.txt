@@ -1,0 +1,7 @@
+Codveda Technology - Python Development Internship
+Level 3 (Advanced) - Task 2: Basic File Encryption & Decryption
+
+Confidential Sample Note:
+This file demonstrates symmetric file encryption using the Fernet algorithm from Python's cryptography library.
+After encryption, its contents become unreadable ciphertext in sample_encrypted.enc.
+Decrypting with the matching secret.key restores this exact original text!
