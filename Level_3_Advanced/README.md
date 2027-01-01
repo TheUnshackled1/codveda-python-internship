@@ -64,3 +64,24 @@ python Level_3_Advanced/task2_file_encryption/encryptor.py --cli
 | 01. Key Ready & Sample Loaded | 02. Encrypted Output (`.enc`) | 03. Decrypted Restored Text | 04. `InvalidToken` Error Handling |
 | :---: | :---: | :---: | :---: |
 | ![Key Ready](screenshots/05_encryptor_key_ready.png) | ![Encrypted File](screenshots/06_encryptor_encrypted.png) | ![Decrypted File](screenshots/07_encryptor_decrypted.png) | ![InvalidToken Error](screenshots/08_encryptor_error.png) |
+
+---
+
+## Task 3: N-Queens Problem (GUI & CLI)
+
+Solves the classic $N$-Queens problem on a 2D chessboard using recursive backtracking with $O(1)$ column and diagonal constraint tracking sets. See [task3_n_queens/README.md](task3_n_queens/README.md) for algorithm & complexity notes.
+
+```bash
+python Level_3_Advanced/task3_n_queens/n_queens.py
+```
+
+Or run in command-line mode:
+```bash
+python Level_3_Advanced/task3_n_queens/n_queens.py --cli --n 4
+```
+
+#### 🖥️ Desktop Application Output Preview
+
+| 01. $4 \times 4$ Solution (`1 of 2`) | 02. $8 \times 8$ Solution (`1 of 92`) | 03. No Solution (`N = 2`) | 04. Invalid Input Handling |
+| :---: | :---: | :---: | :---: |
+| ![4-Queens](screenshots/09_nqueens_4.png) | ![8-Queens](screenshots/10_nqueens_8.png) | ![No Solution](screenshots/11_nqueens_no_solution.png) | ![Invalid Input](screenshots/12_nqueens_error.png) |

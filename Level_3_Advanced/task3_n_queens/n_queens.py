@@ -74,7 +74,7 @@ class NQueensApp(tk.Tk):
     def __init__(self) -> None:
         super().__init__()
         self.title("Codveda — N-Queens Solver")
-        self.geometry("460x660")
+        self.geometry("500x720")
         self.resizable(False, False)
         self.configure(bg=COLORS["bg"])
         self.n_var = tk.StringVar(value="8")
@@ -129,7 +129,7 @@ class NQueensApp(tk.Tk):
             text="N-Queens Backtracking Solver",
             bg=COLORS["bg"],
             fg=COLORS["text"],
-            font=("Segoe UI", 19, "bold"),
+            font=("Segoe UI", 18, "bold"),
             anchor="w",
         ).pack(fill="x", padx=20, pady=(0, 12))
         ctrl_row = tk.Frame(self, bg=COLORS["bg"])

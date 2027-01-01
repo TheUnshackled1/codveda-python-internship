@@ -46,7 +46,9 @@ codveda-python-internship/
     │   ├── sample_encrypted.enc       # Sample encrypted ciphertext output
     │   ├── sample_decrypted.txt       # Restored plaintext matching original
     │   └── secret.key                 # Generated locally (ignored by .gitignore)
-    ├── task3_n_queens.py              # Backtracking N-Queens solver
+    ├── task3_n_queens/
+    │   ├── n_queens.py                # Backtracking N-Queens solver (GUI & --cli)
+    │   └── README.md                  # Backtracking & complexity notes
     └── screenshots/                   # Output preview screenshots for Level 3
 ```
 
@@ -184,8 +186,21 @@ python Level_3_Advanced/task2_file_encryption/encryptor.py --cli
 | :---: | :---: | :---: | :---: |
 | ![Key Ready](Level_3_Advanced/screenshots/05_encryptor_key_ready.png) | ![Encrypted File](Level_3_Advanced/screenshots/06_encryptor_encrypted.png) | ![Decrypted File](Level_3_Advanced/screenshots/07_encryptor_decrypted.png) | ![InvalidToken Error](Level_3_Advanced/screenshots/08_encryptor_error.png) |
 
-#### Task 3: N-Queens Problem *(Upcoming)*
-- Solves the classic N-Queens problem using backtracking.
+#### Task 3: N-Queens Problem (GUI & CLI)
+Solves the classic $N$-Queens problem on a 2D array chessboard using recursive backtracking and $O(1)$ column/diagonal constraint sets (pure Python standard library):
+```bash
+python Level_3_Advanced/task3_n_queens/n_queens.py
+```
+Or run in command-line mode:
+```bash
+python Level_3_Advanced/task3_n_queens/n_queens.py --cli --n 4
+```
+
+##### 🖥️ Desktop Application Output Preview
+
+| 01. $4 \times 4$ Solution (`1 of 2`) | 02. $8 \times 8$ Solution (`1 of 92`) | 03. No Solution (`N = 2`) | 04. Invalid Input Handling |
+| :---: | :---: | :---: | :---: |
+| ![4-Queens](Level_3_Advanced/screenshots/09_nqueens_4.png) | ![8-Queens](Level_3_Advanced/screenshots/10_nqueens_8.png) | ![No Solution](Level_3_Advanced/screenshots/11_nqueens_no_solution.png) | ![Invalid Input](Level_3_Advanced/screenshots/12_nqueens_error.png) |
 
 ---
 
